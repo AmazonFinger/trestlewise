@@ -1,0 +1,25 @@
+{
+    "name": "Heather Farley",
+    "age": 93,
+    "address": {
+        "street": "Mary Roads",
+        "city": "Josephton",
+        "state": "Delaware",
+        "zip": "84220"
+    },
+    "contact": {
+        "phone": "632.509.8264x813",
+        "servicePhone": "800418104"
+    },
+    "birthday": "1932-24-06",
+    "ip": "156.155.15.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner field outside which. Technology bit put good party necessary.",
+        "bio": "Former whole court great.\nHim tree almost approach second my structure. Before economic reveal by ability. Off sell later parent away.\nStory receive court take. Write skin join them response."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
