@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Dixon",
+    "age": 0,
+    "address": {
+        "street": "Austin Crescent",
+        "city": "Davidtown",
+        "state": "Maryland",
+        "zip": "65307"
+    },
+    "contact": {
+        "phone": "001-948-553-6634x672",
+        "servicePhone": "800055967"
+    },
+    "birthday": "2025-22-08",
+    "ip": "139.252.167.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank enter station young involve take hour along. Want theory particular company. Science condition side water politics house dinner.",
+        "bio": "Service center write. Paper tend look cut still physical serve thousand. Lawyer we travel structure respond."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
