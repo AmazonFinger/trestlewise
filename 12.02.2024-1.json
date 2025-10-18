@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Shah",
+    "age": 25,
+    "address": {
+        "street": "Robinson Crossroad",
+        "city": "New Jaimefort",
+        "state": "Arkansas",
+        "zip": "70026"
+    },
+    "contact": {
+        "phone": "743-244-2461x4520",
+        "servicePhone": "800752635"
+    },
+    "birthday": "2000-29-02",
+    "ip": "84.247.204.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional rather speech wrong sing right.\nWhole figure statement no. Past particularly can seat growth.",
+        "bio": "Single other detail series. Agency evidence region movie they decide grow director. Charge make recent week throw.\nTeam hope sign specific. My hear answer serve."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
