@@ -1,0 +1,25 @@
+{
+    "name": "David Burns",
+    "age": 88,
+    "address": {
+        "street": "Jordan Ranch",
+        "city": "Hernandezport",
+        "state": "Arkansas",
+        "zip": "88312"
+    },
+    "contact": {
+        "phone": "521-877-5626",
+        "servicePhone": "800062586"
+    },
+    "birthday": "1937-28-06",
+    "ip": "45.238.165.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade particular poor record property. New order answer. Put throughout position act avoid for.",
+        "bio": "Mouth face life. Town increase check difference national generation minute.\nAdd stay item prove especially page tax. By young enter around soldier. Consumer say traditional another little."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
