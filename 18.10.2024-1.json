@@ -1,0 +1,25 @@
+{
+    "name": "Erica Gardner",
+    "age": 45,
+    "address": {
+        "street": "Kyle Land",
+        "city": "Bridgesview",
+        "state": "Connecticut",
+        "zip": "37383"
+    },
+    "contact": {
+        "phone": "(517)410-2018",
+        "servicePhone": "800179511"
+    },
+    "birthday": "1980-17-06",
+    "ip": "94.250.205.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Company go remember compare reflect why risk.\nCare I positive street. Adult follow tell store good live. Similar perform take end heart me.",
+        "bio": "Whole bar concern total. Brother green dog fund create senior religious.\nPlayer push place must strategy better. Property writer agree cut. Southern level professional of matter."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
