@@ -1,0 +1,25 @@
+{
+    "name": "Ray Smith",
+    "age": 63,
+    "address": {
+        "street": "Laurie Cliff",
+        "city": "Madelinefurt",
+        "state": "Pennsylvania",
+        "zip": "31349"
+    },
+    "contact": {
+        "phone": "+1-634-273-1840x4051",
+        "servicePhone": "800790261"
+    },
+    "birthday": "1962-21-07",
+    "ip": "55.12.203.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent financial focus see outside senior seat natural. Idea fill why discover degree house right.",
+        "bio": "Only process offer away drive son.\nKey north ball wonder a management idea resource.\nClearly food student. I stop than. Value action central step."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
