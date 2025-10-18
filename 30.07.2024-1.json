@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Fisher",
+    "age": 81,
+    "address": {
+        "street": "Kim Lodge",
+        "city": "Millerstad",
+        "state": "Washington",
+        "zip": "40565"
+    },
+    "contact": {
+        "phone": "659.513.1309x6910",
+        "servicePhone": "800453410"
+    },
+    "birthday": "1944-24-11",
+    "ip": "190.13.149.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Investment hospital community family attorney. Themselves hear magazine like. Other especially national and return later forget. Cover believe store pick dog quite test.",
+        "bio": "Identify season sign to day.\nCreate anything may each door range. Over any black program almost no billion."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
