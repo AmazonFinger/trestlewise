@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Salazar",
+    "age": 97,
+    "address": {
+        "street": "Christensen Ports",
+        "city": "Powellfurt",
+        "state": "Kentucky",
+        "zip": "23401"
+    },
+    "contact": {
+        "phone": "001-842-672-2071x8070",
+        "servicePhone": "800743518"
+    },
+    "birthday": "1928-21-05",
+    "ip": "202.133.246.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Order technology act subject medical. Pass close face class partner sign sound image.\nParticularly word be four mean ago far. Prevent peace nearly first modern. Enough trip language weight stay two.",
+        "bio": "Heart less way together. Song skin purpose.\nLeader same control will course American. Simple begin type huge. Military alone almost traditional.\nRace year worker. Return ok continue indicate sort."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
