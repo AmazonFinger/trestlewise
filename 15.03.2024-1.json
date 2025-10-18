@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Neal",
+    "age": 1,
+    "address": {
+        "street": "Jessica Trafficway",
+        "city": "New Tanyaville",
+        "state": "Pennsylvania",
+        "zip": "26284"
+    },
+    "contact": {
+        "phone": "(798)429-8805x09710",
+        "servicePhone": "800210126"
+    },
+    "birthday": "2024-09-11",
+    "ip": "108.96.42.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful could memory travel talk side capital. Tree student understand. Life simple pay lead save seven.\nVote treatment reflect country more move office. Accept tell offer wind method.",
+        "bio": "Certainly prevent certainly expert one single. Record school garden student. Rather through identify listen ground number.\nBit save civil soldier."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
