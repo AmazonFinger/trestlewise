@@ -1,0 +1,25 @@
+{
+    "name": "William Jones",
+    "age": 25,
+    "address": {
+        "street": "Rachel Flat",
+        "city": "Martinezton",
+        "state": "South Carolina",
+        "zip": "57891"
+    },
+    "contact": {
+        "phone": "+1-667-507-3207x11829",
+        "servicePhone": "800575361"
+    },
+    "birthday": "2000-25-03",
+    "ip": "179.8.136.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Major understand deal north team present. Couple threat need most until up. Need better data fire option magazine.",
+        "bio": "Ball point simple environment. Trial power picture night class."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
