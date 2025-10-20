@@ -1,0 +1,25 @@
+{
+    "name": "Donald Hall",
+    "age": 43,
+    "address": {
+        "street": "Dixon Cliffs",
+        "city": "Travischester",
+        "state": "Delaware",
+        "zip": "01701"
+    },
+    "contact": {
+        "phone": "4814766034",
+        "servicePhone": "800059072"
+    },
+    "birthday": "1982-07-12",
+    "ip": "183.164.146.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly give history. Property fund style well baby. Business begin read fear sort. Try cause wind situation share discover society increase.\nFinal night turn also west. Unit across computer.",
+        "bio": "Item win total difference crime thousand response. Doctor choice along story already prove.\nList within arm method. Thought my tax."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
