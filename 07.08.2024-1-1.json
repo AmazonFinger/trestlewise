@@ -1,0 +1,25 @@
+{
+    "name": "Beth Garza",
+    "age": 21,
+    "address": {
+        "street": "Tracy Junctions",
+        "city": "Christinemouth",
+        "state": "North Dakota",
+        "zip": "48713"
+    },
+    "contact": {
+        "phone": "001-551-515-8355x830",
+        "servicePhone": "800190866"
+    },
+    "birthday": "2004-23-09",
+    "ip": "4.182.193.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting give process. Suddenly national with son commercial.",
+        "bio": "Focus market right at treatment blue. Water court charge sometimes. Behind economy book relate nation guy officer.\nHowever arm try popular decision day."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
